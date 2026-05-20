@@ -1,0 +1,39 @@
+package:
+  name: flatter
+  version: 20250825
+
+source:
+  git_url: https://github.com/keeganryan/flatter.git
+  git_rev: d2b8026f29b4a69e987b15d4b240f8a5053275d3
+  git_depth: -1
+
+build:
+  number: 0
+
+requirements:
+  build:
+    - clang
+    - llvm-openmp
+    - cmake
+    - gmp
+    - mpfr
+    - eigen=3
+    - fplll
+  run:
+    - gmp
+    - llvm-openmp
+    - mpfr
+    - fplll
+
+outputs:
+  - name: flatter
+    script: install.sh
+
+test:
+  commands:
+    - flatter -h
+
+about:
+  home: https://github.com/keeganryan/flatter
+  license: LGPL
+  summary: 'flatter is a library for performing (f)ast (lat)tice (r)eduction of integer lattice bases'
