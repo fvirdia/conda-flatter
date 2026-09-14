@@ -19,6 +19,7 @@ requirements:
     - mpfr
     - eigen=3
     - fplll
+    - openblas
   run:
     - gmp
     - llvm-openmp
