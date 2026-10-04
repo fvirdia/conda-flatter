@@ -2,6 +2,8 @@
 
 ## Instructions
 
+Install conda, then copy-paste the following into your terminal. Note, the instructions will automatically clone this repository, install `flatter` and clean up after themselves.
+
 ```bash
 conda activate base
 conda install conda-build
