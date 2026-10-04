@@ -12,8 +12,10 @@ build:
 
 requirements:
   build:
-    - clang
-    - llvm-openmp
+    - gxx [not osx]
+    - libstdcxx [not osx]
+    - clang [osx]
+    - llvm-openmp [osx]
     - cmake
     - gmp
     - mpfr
@@ -21,10 +23,12 @@ requirements:
     - fplll
     - openblas
   run:
+    - libstdcxx [not osx]
+    - llvm-openmp [osx]
     - gmp
-    - llvm-openmp
     - mpfr
     - fplll
+    - openblas
 
 outputs:
   - name: flatter
