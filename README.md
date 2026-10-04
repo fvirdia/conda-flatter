@@ -9,5 +9,4 @@ curl https://raw.githubusercontent.com/fvirdia/conda-flatter/refs/heads/main/get
 ```
 
 Note:
-- `conda activate base` is not optional!!
-- the build commands prioritise `conda-forge` as the channel to install dependencies from, if this is something you care about
+- the build command prioritises `conda-forge` as the channel to install dependencies from
